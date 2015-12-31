@@ -8,5 +8,5 @@ The repository in also matter of updates -- both manually, and automatically fro
 4. List of Documents as well as other detailed information, including Stamp description, CRC, Handlers links ets is stored in TSmatch.xlsx file on the Sheet TOC - Table Of Content.
 
 ## TSmatch History
-In 2010-2012 Alexander Pass and I used to word on the project [match](https://github.com/PavelKhrapkin/match -- initially as a VBA code, later on as a C#.
+In 2010-2012 Alexander Pass and I used to word on the project [match](https://github.com/PavelKhrapkin/match)-- initially as a VBA code, later on as a C#.
 The aim of this application was to provide connection and data exchange between cloud CRM Salesforce, Autodesk portal partnercenter.com, local accounting application 1C. Later this code was adapted to Tekla Structure with Alexander Bobtsov.
