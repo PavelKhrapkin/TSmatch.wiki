@@ -13,7 +13,7 @@ However, beyond of supply chain preparation, the designers on the early stages o
 
 Typical issue - the designer cannot keep all ldetailes, like local availability of supplied components, in his mind. As a result, many construction projects run out of defined time and budget. Quite often, the designer is based on the general, or his local requiremnts, when the target construction and procurement happened far away. As a result, the changes in supply process are not reflected in the design model, which would crearte the issues later on.
 
-TSmatch could help with the estimation values immediately, and could help with model update on later stages. It not always required interaction with Tekla Stuctures, but could get a snapshot in Excel file, allow to edit it with the loal suppliers base without Tekla, and get these changes reflected back in Tekla model later on, when designer could approve or reject proposed changes.
+TSmatch could help with the estimation values immediately, and could help with model update on later stages. It not always required interaction with Tekla Stuctures, but could get a snapshot in Excel file, allow to edit it with the local suppliers base modification without Tekla, and get these changes reflected back in Tekla model later on, when designer could approve or reject proposed changes.
 
 ## TSmatch History
 In 2010-2012 Alexander Pass and I used to word on the project [match](https://github.com/PavelKhrapkin/match)-- initially as a VBA code, later on as a C#.
