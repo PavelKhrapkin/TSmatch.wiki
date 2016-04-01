@@ -1,6 +1,6 @@
 # TSmatch 
 _TSmatch_ application get connected with a Tekla Structures model and material repository in local information bases to seek and setup the materials in match with ones, listed in the repository. As a result the _TSmatch_ Report file placed into the model directory. This Report could be updated, when the model is changed.
-The repository in also matter of updates -- both manually, and automatically from the Internet sources, however, after user command.
+The repository is also matter of updates -- both manually, and automatically from the Internet sources, however, after user command.
 ## TSmatch description
 1. ***Access to Tekla model*** is available over Tekla Open API. In future we expect to make this access bi-directional: when materials get changed, the model in Tekla should also being upgraded. To the moment we read Tekla model into Report only.
 2. Material **Repository** consist on the **Documents**. Now the _Documents_ are just the Excel files - tables with list is available materials from the variety of suppliers. Further we are going to expand it with the html (XML?) files, taken from Internet.
