@@ -16,5 +16,5 @@ Typical issue - the designer cannot keep all ldetailes, like local availability 
 TSmatch could help with the estimation values immediately, and could help with model update on later stages. It not always required interaction with Tekla Stuctures, but could get a snapshot in Excel file, allow to edit it with the local suppliers base modification without Tekla, and get these changes reflected back in Tekla model later on, when designer could approve or reject proposed changes.
 
 ## TSmatch History
-In 2010-2012 Alexander Pass and I used to word on the project [match](https://github.com/PavelKhrapkin/match)-- initially as a VBA code, later on as a C#.
+In 2010-2012 Alexander Pass and I used to work on the project [match](https://github.com/PavelKhrapkin/match)-- initially as a VBA code, later on as a C#.
 The aim of this application was to provide connection and data exchange between cloud CRM Salesforce, Autodesk portal partnercenter.com, local accounting application 1C. Later this code was adapted to Tekla Structure with Alexander Bobtsov.
